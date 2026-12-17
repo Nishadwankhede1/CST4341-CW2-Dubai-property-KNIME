@@ -27,13 +27,14 @@ The CSV Reader and CSV Writer nodes point to `C:\Users\nisha\Downloads\...`. Aft
 
 | Model (test set July to December 2026) | R² | MAE (AED/sq m) | RMSE (AED/sq m) | MAPE |
 |---|---|---|---|---|
+| Baseline: project median only | 0.661 | 2,667 | 4,144 | 15.7% |
 | Linear regression | 0.732 | 2,497 | 3,690 | 14.3% |
 | Random forest | 0.792 | 2,081 | 3,246 | 11.5% |
 | Gradient boosted trees | 0.806 | 2,021 | 3,138 | 10.7% |
 
 - Sales from 28 February to 30 November 2026 were 33% below the same dates in 2025, while the median flat price per square metre from July to November was only 1% to 6% lower. Owners held their prices and the market adjusted through the number of deals.
 - Compared with the gradient boosted trees fair price, the median test sale was 1.1% above it, and only one sale in ten was 13.2% or more below it. A flat offered at about 13% to 15% below the model's fair price is a good deal.
-- K-means split 59 areas into five segments (mean silhouette 0.276). The lower-priced ready communities kept their buyers best, for example International City (Al Warsan First and Warsan Fourth), Arjan (Al Barshaa South Third), Damac Hills and Mudon.
+- K-means split 59 areas into five segments (mean silhouette 0.276). A test run of k = 2 to 8 is kept in the Clustering workflow: k = 2 scored higher (0.331) but only split cheaper ready areas from the rest, and k = 5 scored best of k = 3 to 8. The lower-priced ready communities kept their buyers best, for example International City (Al Warsan First and Warsan Fourth), Arjan (Al Barshaa South Third), Damac Hills and Mudon.
 
 ## Tools
 
